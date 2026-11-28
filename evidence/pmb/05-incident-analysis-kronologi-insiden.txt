@@ -1,0 +1,119 @@
+ammar@LAPTOP-A5VB9OU5:~/pmb-devsecops-lab$ sed "s/REQ-GANTI-DENGAN-NILAI-AKTUAL/REQ-96c50cee17cd48419a7e1a11e971b8af/" queries/incident-analysis.sql \
+  | docker compose exec -T log-db psql -U "$LOG_DB_ADMIN_USER" -d "$LOG_DB_NAME" --file=/dev/stdin
+Pager usage is off.
+Timing is on.
+                tag                | total_event
+-----------------------------------+-------------
+ pmb.pmb-lab-registration-api-1    |       47118
+ pmb.pmb-lab-auth-service-1        |       23566
+ pmb.pmb-lab-verification-worker-1 |          27
+(3 rows)
+
+Time: 8.046 ms
+        time         |     service      | severity |  event_name  |              request_id              | registration_id | error_code
+---------------------+------------------+----------+--------------+--------------------------------------+-----------------+------------
+ 2026-11-20 17:30:08 | registration-api | INFO     | http_request | REQ-f4a7733c3ce64a7d8f8758fd5a44b14b |                 |
+ 2026-11-20 17:30:03 | registration-api | INFO     | http_request | REQ-4461843b58ac4f1e8efc0e8f5a153d6d |                 |
+ 2026-11-20 17:29:57 | registration-api | INFO     | http_request | REQ-2dc0dd3f2e1a4ac0b8b9662a5aac300e |                 |
+ 2026-11-20 17:29:52 | registration-api | INFO     | http_request | REQ-c9e03b445de641e9b73899e261b46963 |                 |
+ 2026-11-20 17:29:47 | registration-api | INFO     | http_request | REQ-bcf2eae7c43346d9b3e36f0f03906035 |                 |
+ 2026-11-20 17:29:42 | registration-api | INFO     | http_request | REQ-a70d29641d7b41ac94f234e544a6aef7 |                 |
+ 2026-11-20 17:29:37 | registration-api | INFO     | http_request | REQ-57e7960d6b9b41029733fcc40fc3f825 |                 |
+ 2026-11-20 17:29:31 | registration-api | INFO     | http_request | REQ-2772eeb957e7473c99e15ffd4131b14a |                 |
+ 2026-11-20 17:29:26 | registration-api | INFO     | http_request | REQ-9056aa4c4696499aa3ed10c484cdf068 |                 |
+ 2026-11-20 17:29:21 | registration-api | INFO     | http_request | REQ-45c415ca80ec4920a1963c932325cd18 |                 |
+ 2026-11-20 17:29:16 | registration-api | INFO     | http_request | REQ-f0b277e591ea461b98c363e642b5cd0b |                 |
+ 2026-11-20 17:29:11 | registration-api | INFO     | http_request | REQ-0c64485ba75b4e9d9df7105212cdc844 |                 |
+ 2026-11-20 17:29:05 | registration-api | INFO     | http_request | REQ-f89504ba8f104425bd9fddbb837d7f32 |                 |
+ 2026-11-20 17:29:00 | registration-api | INFO     | http_request | REQ-8a6c9aae729e4287952e18472dce9ed2 |                 |
+ 2026-11-20 17:28:55 | registration-api | INFO     | http_request | REQ-caa63a180cab48979f5b2a43680f6c38 |                 |
+ 2026-11-20 17:28:50 | registration-api | INFO     | http_request | REQ-48da07a3bcf3418587d40e3917302a2f |                 |
+ 2026-11-20 17:28:45 | registration-api | INFO     | http_request | REQ-deab6881861243f39d4a0b60f585217e |                 |
+ 2026-11-20 17:28:40 | registration-api | INFO     | http_request | REQ-c0438f82b5ac4ce3ae828c5d3dcb662d |                 |
+ 2026-11-20 17:28:34 | registration-api | INFO     | http_request | REQ-c4eeeb1de23046d995668823c729f669 |                 |
+ 2026-11-20 17:28:29 | registration-api | INFO     | http_request | REQ-7dbec016a70a430786f43651ab18d58e |                 |
+ 2026-11-20 17:28:24 | registration-api | INFO     | http_request | REQ-12ef8d951edd4e31bb12912cd151635a |                 |
+ 2026-11-20 17:28:19 | registration-api | INFO     | http_request | REQ-5a8baba76c6e4b29ab30bbf23cea7d3c |                 |
+ 2026-11-20 17:28:14 | registration-api | INFO     | http_request | REQ-44f414442d8b482bb548737ee89d121b |                 |
+ 2026-11-20 17:28:08 | registration-api | INFO     | http_request | REQ-dbb383efe0de41e9982cfd93e5523551 |                 |
+ 2026-11-20 17:28:03 | registration-api | INFO     | http_request | REQ-2e0284ba3be949cea24281e152de6118 |                 |
+ 2026-11-20 17:27:58 | registration-api | INFO     | http_request | REQ-51acb76af6c3408593bdde42bb608357 |                 |
+ 2026-11-20 17:27:53 | registration-api | INFO     | http_request | REQ-cc5433e1d15748cea65e6f8312c933f2 |                 |
+ 2026-11-20 17:27:48 | registration-api | INFO     | http_request | REQ-3ab80529ddda433abfc6a41b2216276c |                 |
+ 2026-11-20 17:27:42 | registration-api | INFO     | http_request | REQ-a6a438ffc54d40fc8a908f159f22248c |                 |
+ 2026-11-20 17:27:37 | registration-api | INFO     | http_request | REQ-1241b3529bb24a7995ccdce22218f4cc |                 |
+ 2026-11-20 17:27:32 | registration-api | INFO     | http_request | REQ-38749a3f9f25426c977e41b91aa199da |                 |
+ 2026-11-20 17:27:27 | registration-api | INFO     | http_request | REQ-4d6b1839f05649c090d82804577145ca |                 |
+ 2026-11-20 17:27:22 | registration-api | INFO     | http_request | REQ-8740438521cd4238adffc4f6638ad348 |                 |
+ 2026-11-20 17:27:16 | registration-api | INFO     | http_request | REQ-27c6fd24d69f476393f9d08703f2c770 |                 |
+ 2026-11-20 17:27:11 | registration-api | INFO     | http_request | REQ-67e64d1267be409f83c30117704686ac |                 |
+ 2026-11-20 17:27:06 | registration-api | INFO     | http_request | REQ-c2150e5aa0c848dfb1031e012664bc5f |                 |
+ 2026-11-20 17:27:01 | registration-api | INFO     | http_request | REQ-ca0191d3596e41e8b0ff2b684d2db342 |                 |
+ 2026-11-20 17:26:56 | registration-api | INFO     | http_request | REQ-8a5ab46f2d944b4dbd0391505c6c980c |                 |
+ 2026-11-20 17:26:51 | registration-api | INFO     | http_request | REQ-5ef0543b3a0d470586e361bd06bab644 |                 |
+ 2026-11-20 17:26:45 | registration-api | INFO     | http_request | REQ-7a51f2f7e3e945d181216d788c804585 |                 |
+ 2026-11-20 17:26:40 | registration-api | INFO     | http_request | REQ-41f0b9df819a4e68aeab018910b32ace |                 |
+ 2026-11-20 17:26:35 | registration-api | INFO     | http_request | REQ-d318a34fb0d14add9b99f53c02f60f17 |                 |
+ 2026-11-20 17:26:30 | registration-api | INFO     | http_request | REQ-edde9bebf1d245a78281b3cce1e217dd |                 |
+ 2026-11-20 17:26:25 | registration-api | INFO     | http_request | REQ-dd1aafce480d41578684b06937d06c5e |                 |
+ 2026-11-20 17:26:19 | registration-api | INFO     | http_request | REQ-f76350d8a5cc4ad0af2fbe5e3a9f47ba |                 |
+ 2026-11-20 17:26:14 | registration-api | INFO     | http_request | REQ-ebef5f30d8e3474da6222461ca5ac560 |                 |
+ 2026-11-20 17:26:09 | registration-api | INFO     | http_request | REQ-430702bdba4c4225af854a2c700e5a2b |                 |
+ 2026-11-20 17:26:04 | registration-api | INFO     | http_request | REQ-977754159a8246c9a1da9b73b147066a |                 |
+ 2026-11-20 17:25:59 | registration-api | INFO     | http_request | REQ-be80e948bf994000986c5eb91544a913 |                 |
+ 2026-11-20 17:25:53 | registration-api | INFO     | http_request | REQ-1611cbc5c4e54486aa89a86562b61b31 |                 |
+(50 rows)
+
+Time: 2.609 ms
+       service       | severity | total
+---------------------+----------+-------
+ verification-worker | WARN     |     6
+ verification-worker | ERROR    |     2
+ registration-api    | WARN     |     1
+(3 rows)
+
+Time: 32.171 ms
+        time         |       service       |       event_name       | severity | attempt |   error_code
+---------------------+---------------------+------------------------+----------+---------+----------------
+ 2026-11-20 17:25:27 | registration-api    | registration_submitted | INFO     |         |
+ 2026-11-20 17:25:27 | registration-api    | http_request           | INFO     |         |
+ 2026-11-20 17:25:27 | verification-worker | verification_started   | INFO     |         |
+ 2026-11-20 17:25:27 | verification-worker | verification_retry     | WARN     | 1       |
+ 2026-11-20 17:25:28 | verification-worker | verification_retry     | WARN     | 2       |
+ 2026-11-20 17:25:29 | verification-worker | verification_retry     | WARN     | 3       |
+ 2026-11-20 17:25:30 | verification-worker | dependency_timeout     | ERROR    | 3       | VERIFY-TIMEOUT
+(7 rows)
+
+Time: 28.863 ms
+    minute_bucket    | total
+---------------------+-------
+ 2026-11-20 17:30:00 |     6
+ 2026-11-20 17:29:00 |    36
+ 2026-11-20 17:28:00 |    33
+ 2026-11-20 17:27:00 |    36
+ 2026-11-20 17:26:00 |    33
+ 2026-11-20 17:25:00 |    71
+ 2026-11-20 17:24:00 |    33
+ 2026-11-20 17:23:00 |    36
+ 2026-11-20 17:22:00 |    36
+ 2026-11-20 17:21:00 |    33
+ 2026-11-20 17:20:00 |    36
+ 2026-11-20 17:19:00 |    33
+ 2026-11-20 17:18:00 |    36
+ 2026-11-20 17:17:00 |    33
+ 2026-11-20 17:16:00 |    36
+(15 rows)
+
+Time: 11.167 ms
+ time | tag | suspicious_message
+------+-----+--------------------
+(0 rows)
+
+Time: 695.972 ms
+ candidate_for_deletion
+------------------------
+                  48740
+(1 row)
+
+Time: 3.261 ms
+ammar@LAPTOP-A5VB9OU5:~/pmb-devsecops-lab$
