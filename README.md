@@ -18,15 +18,6 @@ Kumpulan laporan praktikum mata kuliah **Workshop DevOps** (DevSecOps) — Polit
 | [Bab 8](laporan-bab-8.md) | Hardening container, secret, Trivy, dan private registry | Mandiri |
 | [Bab 9](laporan-bab-9.md) | IAM, OIDC, PKCE, dan RBAC dengan Keycloak | Mandiri |
 
-## Catatan Belajar
-
-Penjelasan per langkah dengan screenshot beranotasi (kotak merah bernomor), kalimat demo, dan kamus istilah.
-
-| Catatan | Topik |
-|---|---|
-| [Catatan Bab 8](catatan-bab-8.md) | Hardening container, secret, Trivy, dan private registry |
-| [Catatan Bab 9](catatan-bab-9.md) | IAM, OIDC, PKCE, dan RBAC dengan Keycloak |
-
 ## Struktur Repository
 
 ```text
@@ -40,8 +31,6 @@ Penjelasan per langkah dengan screenshot beranotasi (kotak merah bernomor), kali
 ├── laporan-pmb.md
 ├── laporan-bab-8.md
 ├── laporan-bab-9.md
-├── catatan-bab-8.md
-├── catatan-bab-9.md
 ├── evidence/
 │   └── pmb/            # keluaran query investigasi (teks)
 └── images/
@@ -52,9 +41,7 @@ Penjelasan per langkah dengan screenshot beranotasi (kotak merah bernomor), kali
     ├── bab-6/
     ├── bab-7/
     ├── bab-8/
-    │   └── catatan/    # versi beranotasi untuk catatan
     ├── bab-9/
-    │   └── catatan/
     └── pmb/
 ```
 
