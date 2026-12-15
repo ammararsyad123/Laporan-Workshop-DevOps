@@ -33,7 +33,7 @@ Kelompok 2, bersama Andi Muhammad Ammar Arsyad (3124600036), Daffi' Achmad Wijay
 ├── laporan-bab-8.md
 ├── laporan-bab-9.md
 ├── evidence/
-│   └── pmb/            # keluaran query investigasi (teks)
+│   └── pmb/           
 └── images/
     ├── logo-pens.png
     ├── bab-1-3/
