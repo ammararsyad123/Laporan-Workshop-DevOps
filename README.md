@@ -2,7 +2,8 @@
 
 Kumpulan laporan praktikum mata kuliah **Workshop DevOps** (DevSecOps) — Politeknik Elektronika Negeri Surabaya.
 
-**Penyusun:** Andi Muhammad Ammar Arsyad (3124600036) — Kelompok 1, bersama Daffi' Achmad Wijayanto (3124600047) dan Yusuf Ramadhani Arianto (3124600056)
+**Penyusun:** Andi Muhammad Ammar Arsyad (3124600036) 
+Kelompok 2, bersama Andi Muhammad Ammar Arsyad (3124600036), Daffi' Achmad Wijayanto (3124600047) dan Yusuf Ramadhani Arianto (3124600056)
 **Dosen Pengampu:** Dr. Ferry Astika Saputra, S.T., M.Sc.
 
 ## Daftar Laporan
@@ -44,10 +45,3 @@ Kumpulan laporan praktikum mata kuliah **Workshop DevOps** (DevSecOps) — Polit
     ├── bab-9/
     └── pmb/
 ```
-
-## Catatan
-
-- Seluruh akun, password, dan data pada screenshot adalah **kredensial sintetis lab** yang hanya berlaku di laptop/VM praktikum. Repository ini sebaiknya tetap **Private**.
-- File `.env`, folder `secrets/`, kunci registry, `reports/` hasil lab, dan dump database tidak disertakan.
-- Mulai Bab 8, nilai secret, password, dan token **tidak pernah ditampilkan** di screenshot maupun laporan; isi `.env` hanya ditampilkan sebagai `<REDACTED>`.
-- Setiap gambar disertai analisis dalam blok kutipan **Analisis**.
