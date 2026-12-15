@@ -1,8 +1,8 @@
 # Laporan Praktikum Workshop DevOps
 
-Kumpulan laporan praktikum mata kuliah **Workshop DevOps** (DevSecOps) — Politeknik Elektronika Negeri Surabaya.
+Kumpulan laporan praktikum mata kuliah **Workshop DevOps** (DevSecOps) - Politeknik Elektronika Negeri Surabaya.
 
-**Penyusun:** Andi Muhammad Ammar Arsyad (3124600036) 
+**Penyusun:** Andi Muhammad Ammar Arsyad (3124600036) -
 Kelompok 2, bersama Andi Muhammad Ammar Arsyad (3124600036), Daffi' Achmad Wijayanto (3124600047) dan Yusuf Ramadhani Arianto (3124600056)
 **Dosen Pengampu:** Dr. Ferry Astika Saputra, S.T., M.Sc.
 
